@@ -28,6 +28,7 @@ Theses XV and XVIII are living theses — updated over time as the market moves,
 | XVI | Software for the Hiring Line — recruiting software for MilTalent | 17 | [miltalent-recruiting-software-thesis.pdf](theses/miltalent-recruiting-software-thesis.pdf) |
 | XVII | The Handover — generational gaps in the professions | 18 | [generational-gaps-thesis.pdf](theses/generational-gaps-thesis.pdf) |
 | XVIII | The First Hive — Google, the eras before it, and the eras after (living thesis) | 21 | [google-hive-eras-thesis.pdf](theses/google-hive-eras-thesis.pdf) |
+| XIX | Funding TAIG — federal and state doors beyond the credit card | 11 | [taig-funding-thesis.pdf](theses/taig-funding-thesis.pdf) |
 
 ## PIO theses (pilot — the 7 Tier 1 market PIOs)
 
