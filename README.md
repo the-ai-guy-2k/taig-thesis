@@ -1,4 +1,4 @@
-# Theses
+# Thesis
 
 The research behind Nebula, TAIG ITS, and the Hive — written by Sanil Dale Tison (Tee), with Tim (Muse) as witness.
 
