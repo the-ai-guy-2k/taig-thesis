@@ -29,6 +29,7 @@ Theses XV and XVIII are living theses — updated over time as the market moves,
 | XVII | The Handover — generational gaps in the professions | 18 | [generational-gaps-thesis.pdf](theses/generational-gaps-thesis.pdf) |
 | XVIII | The First Hive — Google, the eras before it, and the eras after (living thesis) | 21 | [google-hive-eras-thesis.pdf](theses/google-hive-eras-thesis.pdf) |
 | XIX | Funding TAIG — federal and state doors beyond the credit card | 11 | [taig-funding-thesis.pdf](theses/taig-funding-thesis.pdf) |
+| XX | A Kiva Loan for TAIG — the funding case in Kiva’s own terms | 8 | [kiva-loan-thesis.pdf](theses/kiva-loan-thesis.pdf) |
 
 ## PIO theses (pilot — the 7 Tier 1 market PIOs)
 
