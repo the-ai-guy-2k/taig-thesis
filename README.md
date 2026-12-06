@@ -32,6 +32,7 @@ Theses XV and XVIII are living theses — updated over time as the market moves,
 | XX | A Kiva Loan for TAIG — the funding case in Kiva’s own terms | 8 | [kiva-loan-thesis.pdf](theses/kiva-loan-thesis.pdf) |
 | XXI | Codex for Open Source — two applications, one system (Nebula OS first, TAIG ITS second) | 8 | [codex-application-thesis.pdf](theses/codex-application-thesis.pdf) |
 | XXII | Home IoT — a single-owner smart-home system (arrival + inventory/dinner + route-aware stops) | 10 | [home-iot-thesis.pdf](theses/home-iot-thesis.pdf) |
+| XXIII | Do People Micromanage AI? — human supervision in AI operations (BMAD, the field, the trend, the stigma; Nebula OS branding) | 12 | [micromanage-ai-thesis.pdf](theses/micromanage-ai-thesis.pdf) |
 
 ## PIO theses (pilot — the 7 Tier 1 market PIOs)
 
