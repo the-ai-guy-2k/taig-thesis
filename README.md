@@ -34,7 +34,7 @@ Theses XV and XVIII are living theses — updated over time as the market moves,
 | XXII | Home IoT — a single-owner smart-home system (arrival + inventory/dinner + route-aware stops) | 10 | [home-iot-thesis.pdf](theses/home-iot-thesis.pdf) |
 | XXIII | Do People Micromanage AI? — human supervision in AI operations (BMAD, the field, the trend, the stigma; Nebula OS branding) | 12 | [micromanage-ai-thesis.pdf](theses/micromanage-ai-thesis.pdf) |
 | XXIV | Nebula OS for Homeschoolers — the operating layer for the parent-teacher (Duval beachhead, 24-credit benchmark, Bright Futures calendar; investor-facing) | 18 | [nebula-homeschool-thesis.pdf](theses/nebula-homeschool-thesis.pdf) |
-| XXV | The Slowest Speed to Millions — Path A.1, a three-operator Nebula OS team (Tea, Andrea Jacksonville sales, Musty Giggit manager-owner Saint Lucia; Muse as the office product; the $20,000 commission-base salary-money ask; business-plan document) | 12 | [slowest-speed-to-millions-thesis.pdf](theses/slowest-speed-to-millions-thesis.pdf) |
+| XXV | The Slowest Speed to Millions — Path A.1, a three-operator Nebula OS team (Tea, Andrea Jacksonville sales, Musty Giggit manager-owner Saint Lucia; Muse as the office product; the $20,000 commission-base salary-money ask; value/affordability pricing; TAIG ITS the investable object; Jason teaser sent Dec 11, 2026; business-plan document) | 13 | [slowest-speed-to-millions-thesis.pdf](theses/slowest-speed-to-millions-thesis.pdf) |
 
 ## PIO theses (pilot — the 7 Tier 1 market PIOs)
 
